@@ -1,0 +1,1 @@
+def supprimer_parfum(id_parfum)

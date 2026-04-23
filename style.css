@@ -1,0 +1,77 @@
+/* style.css */
+
+/* Définition de la palette de couleurs */
+:root {
+    --dark-gray: #2c3e50;    /* Gris sombre/anthracite pro */
+    --vibrant-pink: #ff6b81; /* Rose moderne et élégant */
+    --soft-pink: #ffeef0;    /* Rose très clair pour les fonds alternés */
+    --pure-white: #ffffff;   /* Blanc */
+    --text-dark: #1e272e;
+}
+
+/* Fond général de l'application */
+.stApp {
+    background-color: var(--pure-white);
+}
+
+/* --- BARRE LATÉRALE (SIDEBAR) --- */
+/* On lui donne le look "Gris sombre" chic */
+[data-testid="stSidebar"] {
+    background-color: var(--dark-gray) !important;
+}
+
+/* Forcer le texte en blanc dans la sidebar pour le contraste */
+[data-testid="stSidebar"] * {
+    color: var(--pure-white) !important;
+}
+
+/* --- CARTES DE STATISTIQUES (ALTERNÉES) --- */
+
+/* Carte version Rose */
+.card-pink {
+    background: linear-gradient(135deg, var(--vibrant-pink) 0%, #ff4757 100%);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(255, 107, 129, 0.3);
+    text-align: center;
+    margin-bottom: 20px;
+}
+.card-pink h3 { color: var(--pure-white) !important; font-size: 1rem; margin-bottom: 5px; }
+.card-pink h2 { color: var(--pure-white) !important; font-size: 1.8rem; font-weight: bold; }
+
+/* Carte version Blanche/Gris très clair */
+.card-white {
+    background: var(--pure-white);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f1f2f6;
+    border-top: 5px solid var(--dark-gray);
+    text-align: center;
+    margin-bottom: 20px;
+}
+.card-white h3 { color: var(--dark-gray) !important; font-size: 1rem; margin-bottom: 5px; }
+.card-white h2 { color: var(--text-dark) !important; font-size: 1.8rem; font-weight: bold; }
+
+/* --- BOUTONS --- */
+div.stButton > button:first-child {
+    background-color: var(--vibrant-pink);
+    color: var(--pure-white);
+    border-radius: 8px;
+    border: none;
+    padding: 10px 20px;
+    width: 100%;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+div.stButton > button:hover {
+    background-color: var(--dark-gray);
+    color: var(--pure-white);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Inputs de formulaires Streamlit */
+div[data-baseweb="input"] {
+    border-radius: 8px;
+}
